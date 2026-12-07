@@ -4,7 +4,17 @@
     <img src="https://img.shields.io/badge/CCDS-Project%20template-328F97?logo=cookiecutter" />
 </a>
 
-Tech Challenge Fase 1 - Analise de fatores que influenciam o NPS em e-commerce
+## Tech Challenge Fase 1 | FIAP Pós-Tech Data Science
+
+### Análise dos fatores que influenciam o Net Promoter Score (NPS) em um e-commerce
+
+**Grupo 36**
+
+
+## Objetivo
+```
+Analisar os fatores operacionais que influenciam a satisfação dos clientes de um e-commerce, representada pelo Net Promoter Score (NPS), gerando insights para apoiar decisões de negócio e futuras abordagens preditivas.
+```
 
 ## Project Organization
 
