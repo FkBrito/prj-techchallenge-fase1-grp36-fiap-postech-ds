@@ -1,13 +1,14 @@
 black
 flake8
 ipython
+ipykernel
 isort
 jupyterlab
 matplotlib
 notebook
 numpy
 pandas
-pip
+seaborn
 pytest
 python-dotenv
 scikit-learn

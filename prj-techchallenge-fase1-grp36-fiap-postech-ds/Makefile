@@ -3,7 +3,7 @@
 #################################################################################
 
 PROJECT_NAME = prj-techchallenge-fase1-grp36-fiap-postech-ds
-PYTHON_VERSION = 3.11
+PYTHON_VERSION = 3.12
 PYTHON_INTERPRETER = python
 
 #################################################################################
