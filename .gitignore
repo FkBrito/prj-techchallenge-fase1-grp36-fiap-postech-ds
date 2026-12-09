@@ -189,3 +189,22 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+
+# Ambiente virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Ambiente
+.env
