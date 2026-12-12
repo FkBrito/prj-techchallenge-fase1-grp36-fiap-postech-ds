@@ -12,6 +12,29 @@
 
 ---
 
+## Documento de Referência
+
+O documento oficial do desafio está disponível em:
+
+- [IAST - Fase 1 - Tech Challenge.pdf](docs/IAST%20-%20Fase%201%20-%20Tech%20Challenge.pdf)
+
+---
+## Documentação Complementar
+
+O histórico das decisões, hipóteses e evolução do projeto está registrado em:
+
+- [worklog.docx](docs/worklog.docx)
+
+---
+
+## Dicionário de Dados
+
+O dicionário utilizado na análise está disponível em:
+
+- [data_dictionary.csv](data/external/data_dictionary.csv)
+
+---
+
 ## Objetivo do Projeto
 
 Analisar os fatores operacionais que influenciam a satisfação dos clientes de um e-commerce, representada pelo Net Promoter Score (NPS), gerando insights para apoiar decisões de negócio e futuras abordagens preditivas.
