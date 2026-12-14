@@ -125,15 +125,15 @@ abordagem inspirada nos conceitos de Storytelling com Dados estudados ao longo d
 - README inicial
 - Notebook 01 - Business Understanding
 - Notebook 02 - Data Diagnosis
+- Notebook 03 - Data Cleaning
+- EDA
 
 ### Em andamento
 
-- Notebook 03 - Data Cleaning
+- Business Insights
 
 ### Planejado
 
-- EDA
-- Business Insights
 - Predictive Approach
 - Executive Storytelling
 

@@ -181,3 +181,26 @@ class NPSDataset:
                 encoding="utf-8",
                 index=False,
             )
+            
+    def get_dictionary_variable_description(
+        self,
+        data_dictionary: pd.DataFrame,
+        variable: str
+    ):
+        
+        """
+            Carrega o dicionário oficial de dados.
+        
+            Returns
+            -------
+            data_dictionary["variavel"] str
+                Descrições da variável.
+        """
+        return (
+            data_dictionary
+            .loc[
+                data_dictionary["variavel"] == variable,
+                "descricao"
+            ]
+            .iloc[0]
+        )
